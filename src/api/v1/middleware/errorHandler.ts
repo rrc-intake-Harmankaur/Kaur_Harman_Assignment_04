@@ -41,7 +41,7 @@ const errorHandler = (
 
     if (err instanceof AppError) {
         res.status(err.statusCode).json(errorResponse(err.message, err.code));
-    } else {
+    } else {  
         res.status(HTTP_STATUS.INTERNAL_SERVER_ERROR).json(
             errorResponse("An unexpected error occurred", "UNKNOWN_ERROR")
         );
