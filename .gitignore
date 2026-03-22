@@ -1,2 +1,5 @@
 node_modules/
 dist/
+src/config/servicekey.json.json
+logs/
+*.log
